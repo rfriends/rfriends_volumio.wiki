@@ -8,7 +8,7 @@
 初 版 2024/08/25  
 第7版 2025/01/09  
   
-０．前提  
+## ０．前提  
   
 ミュージック・プレーヤーvolumioのインストール手順  
 https://rfriends.hatenablog.com/entry/2024/08/24/174527  
@@ -27,7 +27,7 @@ https://rfriends.hatenablog.com/entry/2024/09/04/175016
 RaspberryPi Zeroをラジオにする  
 https://rfriends.hatenablog.com/entry/2022/05/01/154913  
   
-１．システムを最新にする。  
+## １．システムを最新にする。  
   
 　Volumioにsshアクセスします。  
  
@@ -56,7 +56,7 @@ $ sudo apt update && sudo apt install -y ca-certificates
 $ sudo mv /etc/apt/sources.list.d.bak /etc/apt/sources.list.d  
 $ sudo apt upgrade  
 ```  
-２．rfriends3のダウンロードとインストール  
+## ２．rfriends3のダウンロードとインストール  
   
 updateが終了したら、インストールを行います。各種ツールがインストールされ、ホームディレクトリにrfriends3ディレクトリが作成されます。  
 ```  
@@ -69,7 +69,7 @@ $ sh rfriends3_volumio.sh
 ```
 これでインストールは完了です。  
   
-３．rfriends3の実行  
+## ３．rfriends3の実行  
   
 volumioのWeb画面で  
   
@@ -91,7 +91,7 @@ http://volumio.local
   
 ![20240828133221](https://github.com/user-attachments/assets/e53ae714-12c8-4333-85f7-60f304b35075)
 
-４．動作確認 (ラジコを聴く)  
+## ４．動作確認 (ラジコを聴く)  
   
 まず、Volumio側で音量を絞ってください。トップ画面の右下のスピーカーアイコンをタップするとボリューム調整画面が表示されます。  
   
@@ -107,7 +107,7 @@ rfriendsのメニューで、ラジコ - 番組聴取 - 番組を選択し
   
 ![20240825130532](https://github.com/user-attachments/assets/8f323b65-e6f9-43ad-8e51-7dabf4a16549)
 
-５．その他  
+## ５．その他  
     
 これにより、ラジコやらじるらじる、音楽が良い音で楽しめるようになります。    
     
