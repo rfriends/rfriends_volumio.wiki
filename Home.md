@@ -61,11 +61,11 @@ $ sudo apt upgrade
 updateが終了したら、インストールを行います。各種ツールがインストールされ、ホームディレクトリにrfriends3ディレクトリが作成されます。  
 ```  
 $ cd ~/  
-$ sudo apt install git  
+$ sudo apt-get install git  
 $ rm -rf rfriends_volumio  
 $ git clone https://github.com/rfriends/rfriends_volumio.git  
 $ cd rfriends_volumio  
-$ sh rfriends3_volumio.sh  
+$ sh rfriends_volumio.sh  
 ```
 これでインストールは完了です。  
   
