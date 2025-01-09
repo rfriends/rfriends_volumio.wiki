@@ -36,33 +36,37 @@ https://rfriends.hatenablog.com/entry/2022/05/01/154913
  
 以下を入力しシステムを最新にします。  
   
+```
 $ sudo apt update && sudo apt upgrade -y  
+```
   
 その際、以下のようなメッセージが表示されることがあります。  
   
 Certificate verification failed: The certificate is NOT trusted. The certificate chain uses not yet valid certificate.  
   
 その場合は、時間を置いて再度実行してみてください。  
-  
+```  
 $ sudo apt update && sudo apt upgrade  
+```
   
 それでもダメな場合は、以下を実行してください。  
-  
+```  
 $ sudo mv /etc/apt/sources.list.d /etc/apt/sources.list.d.bak  
 $ sudo apt update && sudo apt install -y ca-certificates  
 $ sudo mv /etc/apt/sources.list.d.bak /etc/apt/sources.list.d  
 $ sudo apt upgrade  
-  
+```  
 ２．rfriends3のダウンロードとインストール  
   
 updateが終了したら、インストールを行います。各種ツールがインストールされ、ホームディレクトリにrfriends3ディレクトリが作成されます。  
-  
+```  
 $ cd ~/  
 $ sudo apt install git  
 $ rm -rf rfriends_volumio  
 $ git clone https://github.com/rfriends/rfriends_volumio.git  
 $ cd rfriends_volumio  
 $ sh rfriends3_volumio.sh  
+```
 これでインストールは完了です。  
   
 ３．rfriends3の実行  
@@ -75,11 +79,12 @@ volumio
   
 だった場合、ウェブブラウザ（edge,chrome,firefox,...）を起動し、以下を入力してください。  
   
+```
 rfriends3  :   
 http://volumio.local:8000  
 volumio :   
 http://volumio.local  
-  
+```  
 以下のような画面が出たら成功です。ブラウザはローカル(現在実行中のPC)でもリモート（同一ネットワーク上のPC,MAC,スマホ等）でもOKです。  
   
 「ヘルプ」「システム更新」でシステムを最新にしてください。  
