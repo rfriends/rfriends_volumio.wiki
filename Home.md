@@ -37,7 +37,7 @@ https://rfriends.hatenablog.com/entry/2022/05/01/154913
 以下を入力しシステムを最新にします。  
   
 ```
-$ sudo apt update && sudo apt upgrade -y  
+$ sudo apt-get update && sudo apt-get upgrade -y  
 ```
   
 その際、以下のようなメッセージが表示されることがあります。  
@@ -46,7 +46,7 @@ Certificate verification failed: The certificate is NOT trusted. The certificate
 ```  
 その場合は、時間を置いて再度実行してみてください。  
 ```  
-$ sudo apt update && sudo apt upgrade  
+$ sudo apt-get update && sudo apt-get upgrade -y  
 ```
   
 それでもダメな場合は、以下を実行してください。  
@@ -54,7 +54,7 @@ $ sudo apt update && sudo apt upgrade
 $ sudo mv /etc/apt/sources.list.d /etc/apt/sources.list.d.bak  
 $ sudo apt update && sudo apt install -y ca-certificates  
 $ sudo mv /etc/apt/sources.list.d.bak /etc/apt/sources.list.d  
-$ sudo apt upgrade  
+$ sudo apt-get upgrade -y  
 ```  
 ## ２．rfriends3のダウンロードとインストール  
   
