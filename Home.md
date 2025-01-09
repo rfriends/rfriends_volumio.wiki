@@ -41,9 +41,9 @@ $ sudo apt update && sudo apt upgrade -y
 ```
   
 その際、以下のようなメッセージが表示されることがあります。  
-  
+```  
 Certificate verification failed: The certificate is NOT trusted. The certificate chain uses not yet valid certificate.  
-  
+```  
 その場合は、時間を置いて再度実行してみてください。  
 ```  
 $ sudo apt update && sudo apt upgrade  
