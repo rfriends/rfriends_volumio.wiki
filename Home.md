@@ -95,7 +95,8 @@ http://volumio.local
   
 まず、Volumio側で音量を絞ってください。トップ画面の右下のスピーカーアイコンをタップするとボリューム調整画面が表示されます。  
   
-![20240825130906](https://github.com/user-attachments/assets/68322ffa-8377-4e56-98e6-86ef0d9d208c)
+![20240825130906](https://github.com/user-attachments/assets/68322ffa-8377-4e56-98e6-86ef0d9d208c)  
+  
 ![20240825130658](https://github.com/user-attachments/assets/35ce4897-0036-45c0-a2a8-317b1156e387)
 
 rfriendsのメニューで、ラジコ - 番組聴取 - 番組を選択し  
