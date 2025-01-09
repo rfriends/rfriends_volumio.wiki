@@ -2,10 +2,11 @@
   
 　ミュージックプレーヤーvolumio上にrfriendsをインストールするという企画です。  
 音楽に加えて、ラジオのライブ放送や録音放送がRaspberryPiで楽しめるようになります。  
+ 
+![20240829032049](https://github.com/user-attachments/assets/a1444fbb-d046-4f02-b1f3-7acafa9eed58)
   
-  
-初 版　2024/08/25  
-第7版  2025/01/09  
+初 版 2024/08/25  
+第7版 2025/01/09  
   
 ０．前提  
   
@@ -29,7 +30,10 @@ https://rfriends.hatenablog.com/entry/2022/05/01/154913
 １．システムを最新にする。  
   
 　Volumioにsshアクセスします。  
-  
+ 
+![20240825110256](https://github.com/user-attachments/assets/626a97c2-cd27-426c-ab71-99d1bec32cb0)
+
+ 
 以下を入力しシステムを最新にします。  
   
 $ sudo apt update && sudo apt upgrade -y  
@@ -80,16 +84,23 @@ http://volumio.local
   
 「ヘルプ」「システム更新」でシステムを最新にしてください。  
   
+![20240828133221](https://github.com/user-attachments/assets/e53ae714-12c8-4333-85f7-60f304b35075)
+
 ４．動作確認 (ラジコを聴く)  
   
 まず、Volumio側で音量を絞ってください。トップ画面の右下のスピーカーアイコンをタップするとボリューム調整画面が表示されます。  
   
+![20240825130906](https://github.com/user-attachments/assets/68322ffa-8377-4e56-98e6-86ef0d9d208c)
+![20240825130658](https://github.com/user-attachments/assets/35ce4897-0036-45c0-a2a8-317b1156e387)
+
 rfriendsのメニューで、ラジコ - 番組聴取 - 番組を選択し  
   
 聴取（サーバ）を選択すると音がスピーカから再生されます。  
   
 音量調整はVolumio側で行ってください。  
   
+![20240825130532](https://github.com/user-attachments/assets/8f323b65-e6f9-43ad-8e51-7dabf4a16549)
+
 ５．その他  
     
 これにより、ラジコやらじるらじる、音楽が良い音で楽しめるようになります。    
